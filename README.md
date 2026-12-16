@@ -19,3 +19,7 @@ Download the repository and open the project folder in Visual Studio Code. Insta
 Automatic Data Loading
 Both notebooks automatically load the required datasets from local files or download them from GitHub if necessary. No manual dataset uplopad is required.
 Both notebooks have been successfully executed in Google Colab. Execution times may vary depending on the runtime environment. Allow several minutes for both notebooks to complete.
+## Known Limitation
+Q1 is limited to a maximum of two permanent stuck-at faults in circuits without feedback.
+
+Q2 contains 25 overlapping patient IDs between the development and test datasets, which may affect the independence of the evaluation. The disease prediction model is intended for educational purposes and has not been clinically validated.
